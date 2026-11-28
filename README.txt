@@ -1,0 +1,1 @@
+GitHub Pages: index.html, style.css, script.js fayllarini bir papkaga yuklang. Settings > Pages > Deploy from a branch > main > /(root). index.html nomini o'zgartirmang.
